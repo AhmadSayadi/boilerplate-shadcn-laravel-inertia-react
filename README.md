@@ -134,6 +134,14 @@ const { hasPermission } = usePermission();
 - Chevron rotate animasi buka/tutup
 - Scroll position persist saat navigasi
 
+### Log Viewer
+
+Menggunakan **[opcodesio/log-viewer](https://github.com/opcodesio/log-viewer)** untuk melihat log aplikasi via browser.
+
+- **URL**: `/log-viewer` (open new tab dari sidebar)
+- **Akses**: Hanya role `super-admin`
+- **Fitur**: Search, filter by level, real-time, multi-file support
+
 ## Setup
 
 ```bash

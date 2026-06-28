@@ -21,5 +21,10 @@ class AppServiceProvider extends ServiceProvider
     public function boot(): void
     {
         Vite::prefetch(concurrency: 3);
+
+        // Log Viewer - restrict to super-admin only
+        \Opcodes\LogViewer\Facades\LogViewer::auth(function ($request) {
+            return $request->user()?->hasRole('super-admin');
+        });
     }
 }
